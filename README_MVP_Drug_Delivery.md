@@ -27,11 +27,11 @@ learning.**
 
 ## Hipóteses investigadas
 
-**H1 --- Concentração de polímero:** formulações com maior porcentagem
+**H1: Concentração de polímero:** formulações com maior porcentagem
 de polímero tendem a apresentar menores percentuais de dissolução,
 especialmente ao final do ensaio.
 
-**H2 --- Aparato experimental:** o tipo de aparelho utilizado no ensaio
+**H2: Aparato experimental:** o tipo de aparelho utilizado no ensaio
 (`apparatus_type` --- USP I ou USP II) está associado a diferenças no
 percentual de fármaco dissolvido em 60 minutos (`C_60`).
 
@@ -77,14 +77,6 @@ principais colunas estão:
   `C_0` a `C_480`                     Valores de dissolução registrados
                                       nos tempos indicados pelas colunas
   -----------------------------------------------------------------------
-
-**Nota sobre a proveniência:** o GitHub é o local de disponibilização do
-arquivo utilizado neste projeto. A fonte primária dos dados, autoria
-original, licença, período de coleta e condições experimentais completas
-não estão identificados nos metadados disponíveis. Portanto, o
-repositório não deve ser interpretado como a fonte científica original
-do dataset. Essas informações devem ser confirmadas com o responsável
-pela disponibilização antes de uma reutilização ou publicação.
 
 ## Etapas da análise
 
@@ -142,20 +134,6 @@ O notebook documenta três frentes principais:
 As bases original, de trabalho e com indicadores derivados são mantidas
 separadas para favorecer a rastreabilidade.
 
-## Como executar
-
-1.  Abra o [Google Colab](https://colab.research.google.com/).
-2.  Selecione **Arquivo → Fazer upload de notebook**.
-3.  Envie o arquivo `.ipynb` deste projeto.
-4.  Confirme que o repositório GitHub está público e que a URL RAW do
-    CSV está acessível.
-5.  Selecione **Ambiente de execução → Executar tudo**.
-6.  Confira as saídas, tabelas e gráficos gerados e verifique se todas
-    as células foram executadas sem erros.
-
-O notebook realiza a leitura do dataset diretamente pela URL RAW do
-GitHub; não é necessário fazer upload manual do CSV no Colab.
-
 ## Bibliotecas utilizadas
 
 -   `pandas` --- manipulação e análise de dados;
@@ -182,14 +160,6 @@ GitHub; não é necessário fazer upload manual do CSV no Colab.
     conjunto analisado; não demonstram causalidade, equivalência
     farmacopéica, eficácia clínica ou desempenho de produtos comerciais.
 
-## Transparência no uso de IA
-
-Ferramentas de inteligência artificial generativa foram utilizadas como
-apoio à estruturação do notebook, elaboração e revisão de comentários,
-organização do código e redação de interpretações. A estudante é
-responsável por revisar o conteúdo, compreender os procedimentos,
-executar e validar o notebook e conferir os resultados antes da entrega.
-
 ## Referências técnicas
 
 -   [Documentação do pandas](https://pandas.pydata.org/docs/)
@@ -201,6 +171,6 @@ executar e validar o notebook e conferir os resultados antes da entrega.
 
 ------------------------------------------------------------------------
 
-**Autora:** Lohaine das Neves Pereira Cruz\
-**Projeto:** MVP --- Análise de Dados e Boas Práticas\
+**Autor:** Raphael Lopes\
+**Projeto:** MVP Análise de Dados e Boas Práticas\
 **Ambiente recomendado:** Google Colab / Jupyter Notebook
