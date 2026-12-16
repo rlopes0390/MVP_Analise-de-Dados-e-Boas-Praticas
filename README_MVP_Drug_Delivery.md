@@ -1,4 +1,4 @@
-# MVP --- Análise de Dados e Boas Práticas
+# MVP_Análise de Dados e Boas Práticas
 
 ## Associação entre a concentração de polímero, o aparato experimental e o perfil de dissolução de formulações farmacêuticas
 
